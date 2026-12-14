@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 290" width="840" height="290" role="img" aria-labelledby="t d">
+<title id="t">GitHub activity</title>
+<desc id="d">981 contributions, last 12 months; 53 active days, last 12 months; 219 busiest week, last 26 weeks. Weekly totals: 2026-06-21: 0, 2026-06-28: 5, 2026-07-05: 3, 2026-07-12: 0, 2026-07-19: 0, 2026-07-26: 0, 2026-08-02: 0, 2026-08-09: 0, 2026-08-16: 0, 2026-08-23: 0, 2026-08-30: 0, 2026-09-06: 33, 2026-09-13: 44, 2026-09-20: 36, 2026-09-27: 219, 2026-10-04: 212, 2026-10-11: 25, 2026-10-18: 52, 2026-10-25: 104, 2026-11-01: 3, 2026-11-08: 104, 2026-11-15: 40, 2026-11-22: 77, 2026-11-29: 23, 2026-12-06: 0, 2026-12-13: 0</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}.v{font-size:26px;font-weight:600;fill:#1f2328}.l{font-size:12px;fill:#59636e}.c{font-size:12px;font-weight:600;fill:#1f2328}</style>
+<rect x=".5" y=".5" width="839" height="289" rx="8" fill="#ffffff" stroke="#d1d9e0"/>
+<text class="v" x="24" y="42">981</text><text class="l" x="24" y="62">contributions, last 12 months</text>
+<text class="v" x="294" y="42">53</text><text class="l" x="294" y="62">active days, last 12 months</text>
+<text class="v" x="564" y="42">219</text><text class="l" x="564" y="62">busiest week, last 26 weeks</text>
+<line x1="56" x2="816" y1="250.0" y2="250.0" stroke="#d1d9e0"/>
+<text class="l" x="48" y="254.0" text-anchor="end">0</text>
+<line x1="56" x2="816" y1="204.0" y2="204.0" stroke="#e6eaef"/>
+<text class="l" x="48" y="208.0" text-anchor="end">100</text>
+<line x1="56" x2="816" y1="158.0" y2="158.0" stroke="#e6eaef"/>
+<text class="l" x="48" y="162.0" text-anchor="end">200</text>
+<line x1="56" x2="816" y1="112.0" y2="112.0" stroke="#e6eaef"/>
+<text class="l" x="48" y="116.0" text-anchor="end">300</text>
+<path fill="#257de0" d="M89.8 250v-0.0q0 -2.3 2.3 -2.3h15.4q2.3 0 2.3 2.3v0.0z"/>
+<text class="l" x="99.8" y="270" text-anchor="middle">Jul</text>
+<path fill="#257de0" d="M119.1 250v-0.0q0 -1.4 1.4 -1.4h17.2q1.4 0 1.4 1.4v0.0z"/>
+<text class="l" x="216.8" y="270" text-anchor="middle">Aug</text>
+<text class="l" x="362.9" y="270" text-anchor="middle">Sep</text>
+<path fill="#257de0" d="M382.2 250v-11.2q0 -4.0 4.0 -4.0h12.0q4.0 0 4.0 4.0v11.2z"/>
+<path fill="#257de0" d="M411.4 250v-16.2q0 -4.0 4.0 -4.0h12.0q4.0 0 4.0 4.0v16.2z"/>
+<path fill="#257de0" d="M440.6 250v-12.6q0 -4.0 4.0 -4.0h12.0q4.0 0 4.0 4.0v12.6z"/>
+<path fill="#257de0" d="M469.8 250v-96.7q0 -4.0 4.0 -4.0h12.0q4.0 0 4.0 4.0v96.7z"/>
+<text class="c" x="479.8" y="143.3" text-anchor="middle">219</text>
+<text class="l" x="479.8" y="270" text-anchor="middle">Oct</text>
+<path fill="#257de0" d="M499.1 250v-93.5q0 -4.0 4.0 -4.0h12.0q4.0 0 4.0 4.0v93.5z"/>
+<path fill="#257de0" d="M528.3 250v-7.5q0 -4.0 4.0 -4.0h12.0q4.0 0 4.0 4.0v7.5z"/>
+<path fill="#257de0" d="M557.5 250v-19.9q0 -4.0 4.0 -4.0h12.0q4.0 0 4.0 4.0v19.9z"/>
+<path fill="#257de0" d="M586.8 250v-43.8q0 -4.0 4.0 -4.0h12.0q4.0 0 4.0 4.0v43.8z"/>
+<path fill="#257de0" d="M616.0 250v-0.0q0 -1.4 1.4 -1.4h17.2q1.4 0 1.4 1.4v0.0z"/>
+<text class="l" x="626.0" y="270" text-anchor="middle">Nov</text>
+<path fill="#257de0" d="M645.2 250v-43.8q0 -4.0 4.0 -4.0h12.0q4.0 0 4.0 4.0v43.8z"/>
+<path fill="#257de0" d="M674.5 250v-14.4q0 -4.0 4.0 -4.0h12.0q4.0 0 4.0 4.0v14.4z"/>
+<path fill="#257de0" d="M703.7 250v-31.4q0 -4.0 4.0 -4.0h12.0q4.0 0 4.0 4.0v31.4z"/>
+<path fill="#257de0" d="M732.9 250v-6.6q0 -4.0 4.0 -4.0h12.0q4.0 0 4.0 4.0v6.6z"/>
+<text class="l" x="742.9" y="270" text-anchor="middle">Dec</text>
+<text class="l" x="56" y="94">Contributions per week</text></svg>

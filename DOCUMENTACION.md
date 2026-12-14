@@ -28,6 +28,17 @@ Las rutas de worktrees son locales, relativas a la raíz del propietario; no se 
 
 No había propuestas abiertas al consultar GitHub el 24/10.
 
+## Rediseño del perfil (14 de diciembre de 2026)
+
+Trabajo hecho en `feat/perfil-readme` e integrado en `main`.
+
+- **Fallo corregido:** las tarjetas de `github-readme-stats.vercel.app` mostraban "Could not fetch total commits" y "No languages data" (no hay repositorios propios públicos con código que medir). Se retiraron.
+- **Gráfico propio:** `scripts/activity_chart.py` genera `assets/activity-light.svg` y `assets/activity-dark.svg` con el calendario de contribuciones visible en el perfil. No publica nombres ni lenguajes de repositorios privados.
+- **Actualización:** `.github/workflows/activity-chart.yml`, cada lunes y a mano desde Actions, con el token automático de GitHub. Hace commit en `main` solo si cambian los SVG; conviene hacer `git pull` antes de editar.
+- **Contenido:** README basado en el CV en inglés. No se publican el teléfono ni el correo.
+- **Pruebas:** insignias, imágenes y temas claro y oscuro comprobados en local con el renderizador de GitHub.
+- **Siguiente acción:** comprobar que la ejecución semanal del workflow sigue funcionando y actualizar el portfolio web.
+
 ## Continuar con Claude
 
 1. Leer este índice y las reglas AGENTS.md que existan en el proyecto y sus padres.

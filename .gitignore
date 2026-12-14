@@ -1,0 +1,4 @@
+.env
+.claude/
+local-archive/
+__pycache__/
